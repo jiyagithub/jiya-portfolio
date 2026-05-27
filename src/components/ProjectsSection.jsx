@@ -40,7 +40,8 @@ const projects = [
       "A personal space showcasing my journey as an ECE student featuring my projects, skills, and passion for full stack development and AI/ML.",
     image: "/projects/project3.png",
     tags: ["Python", "React", "Node.js", "TailwindCSS", "ReactJS"],
-    githubUrl: "https://github.com/Adityabt",
+    demoUrl: "https://jiya-portfolio-blue.vercel.app/#hero",
+    githubUrl: "https://github.com/jiyagithub/jiya-portfolio",
   },
 ];
 
